@@ -196,7 +196,7 @@ The website can be deployed to any static hosting service:
 ## Adding music
 
 The Music section is in `lifes.html` at `#music`. To publish a song or album link,
-remove the `.music-empty` placeholder and add one card inside `.music-grid`:
+add one card inside `.music-grid`:
 
 ```html
 <a class="music-card" href="https://your-music-link.example/">
@@ -210,6 +210,12 @@ Replace the URL, title, year, and type (`Song` or `Album`) for each entry. A lin
 can point to a streaming service, an album page, or an audio file added to this
 repository. This static site has no browser-based upload form; add files and
 links to the repository, then commit and push to publish them.
+
+The In Sights album lives at `music/in-sights/index.html`. Keep its `media/`
+folder alongside the HTML: the ten MP4 files are required for playback. Artwork
+and lyrics are embedded in the album HTML; `images/music/in-sights.jpg` is the
+cover used on the Lifes page. Store the media as regular Git files, not Git LFS,
+so GitHub Pages can serve them.
 
 ## Contact
 
