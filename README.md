@@ -193,10 +193,28 @@ The website can be deployed to any static hosting service:
 - Check CSS file paths
 - Verify all CSS classes are properly defined
 
+## Adding music
+
+The Music section is in `lifes.html` at `#music`. To publish a song or album link,
+remove the `.music-empty` placeholder and add one card inside `.music-grid`:
+
+```html
+<a class="music-card" href="https://your-music-link.example/">
+    <span class="music-type">Song · 2026</span>
+    <h3>Song title</h3>
+    <span class="music-listen">Listen &rarr;</span>
+</a>
+```
+
+Replace the URL, title, year, and type (`Song` or `Album`) for each entry. A link
+can point to a streaming service, an album page, or an audio file added to this
+repository. This static site has no browser-based upload form; add files and
+links to the repository, then commit and push to publish them.
+
 ## Contact
 
 For questions or suggestions about this website, please contact Di Zhu at dizhu@umn.edu.
 
 ## License
 
-This website is created for Di Zhu's personal use. All rights reserved. 
+This website is created for Di Zhu's personal use. All rights reserved.

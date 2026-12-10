@@ -1644,3 +1644,79 @@ section {
         flex-basis: min(280px, 78vw);
     }
 }
+
+/* Music links on the Lifes page. */
+.life-music {
+    padding: 56px 0;
+    background: #fff;
+    scroll-margin-top: 80px;
+}
+
+.life-music h2 {
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+.music-intro {
+    margin: 8px 0 24px;
+    color: #666;
+}
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 24px;
+}
+
+.music-empty {
+    grid-column: 1 / -1;
+    padding: 36px 24px;
+    border: 1px dashed #ccc;
+    background: #fafafa;
+    text-align: center;
+    color: #666;
+}
+
+.music-symbol {
+    display: block;
+    margin-bottom: 8px;
+    color: #4183D7;
+    font-size: 36px;
+    line-height: 1;
+}
+
+.music-card {
+    display: block;
+    padding: 28px;
+    border: 1px solid #ddd;
+    color: #111;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.music-card:hover {
+    border-color: #4183D7;
+    background: #f5f9ff;
+}
+
+.music-card:focus-visible {
+    outline: 2px solid #4183D7;
+    outline-offset: 4px;
+}
+
+.music-card h3 {
+    margin: 8px 0 16px;
+    font-size: 22px;
+}
+
+.music-type {
+    color: #666;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.music-listen {
+    color: #2865b5;
+    font-weight: 600;
+}
