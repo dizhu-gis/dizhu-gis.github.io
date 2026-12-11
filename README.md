@@ -227,10 +227,17 @@ This website is created for Di Zhu's personal use. All rights reserved.
 
 ## Visitor counter
 
-`js/visitor-counter.js` displays a shared Vercount total in the footer of the five
-main pages (Home, Publications, Projects, Demos, and Lifes). It counts page loads,
-including reloads, rather than unique people or sessions. Standalone demos and
-the album player are not included.
+`js/visitor-counter.js` counts page loads across every hosted HTML page, including
+standalone demos and the album player. The shared Vercount total is displayed in
+the main site footers; standalone apps count without adding UI over their maps
+or players. Reloads count; this is not a unique-person or session count. External
+demos hosted on other websites are outside this total. Song changes within the
+player are not new page loads.
+
+When adding or replacing an HTML page, include the shared counter script before
+`</body>` using the correct relative path (for example,
+`<script src="../../js/visitor-counter.js?v=3" defer></script>` for an album).
+Keep this include when replacing the album HTML from a new release.
 
 Counting runs only on `https://www.dizhu-gis.com`; local previews and other hosts
 do not contact the counter service. The browser sends the page origin and path

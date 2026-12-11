@@ -76,4 +76,6 @@ refreshCounts();setInterval(()=>{if(document.visibilityState==='visible')refresh
 
 const initial=songs.findIndex(s=>s.slug===location.hash.slice(1));select(initial<0?0:initial,false,false);
 window.addEventListener('hashchange',()=>{const i=songs.findIndex(s=>s.slug===location.hash.slice(1));if(i>=0&&i!==current)select(i,false)});
-</script></body></html>
+</script>
+    <script src="../../js/visitor-counter.js?v=3" defer></script>
+</body></html>

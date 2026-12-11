@@ -988,4 +988,6 @@ $('#expanded-details').onclick=()=>{const shown=$('#atlas').classList.toggle('sh
 document.addEventListener('keydown',event=>{if(!expanded)return;if(event.key==='Escape'){event.preventDefault();setExpanded(false);}else if(event.key==='Tab'){const els=[...$('#atlas').querySelectorAll('a[href],button,input,select,[tabindex="0"]')].filter(el=>!el.disabled&&el.getClientRects().length);const first=els[0],last=els[els.length-1];if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}}});
 new ResizeObserver(()=>{map.invalidateSize({pan:false,debounceMoveend:true});}).observe($('#map'));
 </script>
+
+    <script src="../js/visitor-counter.js?v=3" defer></script>
 </body></html>

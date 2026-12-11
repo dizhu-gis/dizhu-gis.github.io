@@ -1,13 +1,15 @@
-// Shared page-view counter for the main website. Local previews never count.
+// Shared page-view counter for every hosted HTML page. Local previews never count.
 (async () => {
+    if (window.siteVisitCounterStarted) return;
+    window.siteVisitCounterStarted = true;
     const footer = document.querySelector('footer .container');
-    if (!footer) return;
 
     const counter = document.createElement('p');
     counter.className = 'visitor-counter';
     counter.innerHTML = 'Site page views: <span class="visitor-count">Loading…</span>';
-    counter.title = 'Total page loads on the main site pages. Repeat visits and reloads count. Powered by Vercount.';
-    footer.appendChild(counter);
+    counter.title = 'Total page loads across this website, including demos and music. Repeat visits and reloads count. Powered by Vercount.';
+    // Standalone apps count too, without inserting UI over their maps or players.
+    if (footer) footer.appendChild(counter);
     const display = counter.querySelector('.visitor-count');
 
     if (location.protocol !== 'https:' || location.hostname !== 'www.dizhu-gis.com') {
