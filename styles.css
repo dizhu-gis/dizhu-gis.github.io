@@ -1755,3 +1755,12 @@ section {
         aspect-ratio: 1;
     }
 }
+
+.visitor-counter {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid currentColor;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.8;
+}

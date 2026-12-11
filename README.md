@@ -224,3 +224,17 @@ For questions or suggestions about this website, please contact Di Zhu at dizhu@
 ## License
 
 This website is created for Di Zhu's personal use. All rights reserved.
+
+## Visitor counter
+
+`js/visitor-counter.js` displays a shared Busuanzi total in the footer of the five
+main pages (Home, Publications, Projects, Demos, and Lifes). It counts page loads,
+including reloads, rather than unique people or sessions. Standalone demos and
+the album player are not included.
+
+Counting runs only on `https://www.dizhu-gis.com`; local previews and other hosts
+do not contact the counter service. The hosted script sends counting requests
+to Busuanzi, which maintains the total externally. The service may already have
+a count for this domain; it cannot reconstruct visits before tracking existed.
+Service outages or blocked scripts show an unavailable message, never a fake
+zero. Publish the changes to start recording live traffic.
