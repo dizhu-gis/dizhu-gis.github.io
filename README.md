@@ -227,14 +227,18 @@ This website is created for Di Zhu's personal use. All rights reserved.
 
 ## Visitor counter
 
-`js/visitor-counter.js` displays a shared Busuanzi total in the footer of the five
+`js/visitor-counter.js` displays a shared Vercount total in the footer of the five
 main pages (Home, Publications, Projects, Demos, and Lifes). It counts page loads,
 including reloads, rather than unique people or sessions. Standalone demos and
 the album player are not included.
 
 Counting runs only on `https://www.dizhu-gis.com`; local previews and other hosts
-do not contact the counter service. The hosted script sends counting requests
-to Busuanzi, which maintains the total externally. The service may already have
-a count for this domain; it cannot reconstruct visits before tracking existed.
-Service outages or blocked scripts show an unavailable message, never a fake
-zero. Publish the changes to start recording live traffic.
+do not contact the counter service. The browser sends the page origin and path
+(without query strings or fragments) to Vercount's public counting API. The
+integration does not set visitor cookies or use local storage, and requests only
+page-view counting (`isNewUv: false`). The service maintains the total externally.
+
+Vercount replaces the unresponsive Busuanzi endpoint. Its total is separate;
+previous counts are not migrated and historical visits cannot be reconstructed.
+Service outages, blocked requests, or invalid responses show an unavailable
+message, never a fabricated zero. Publish the changes to use the new service.
